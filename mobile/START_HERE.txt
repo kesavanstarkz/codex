@@ -1,0 +1,26 @@
+========================================
+START HERE - Quick Reference
+========================================
+
+PROBLEM: "The system cannot find the path specified"
+
+SOLUTION: Use EAS Build (Easiest - No SDK Setup!)
+
+Commands:
+  npm install -g eas-cli
+  eas login
+  cd mobile
+  eas build:configure
+  eas build --profile development --platform android
+
+After build: Download APK, install on device, run npm start
+
+========================================
+
+OR Diagnose Local Build Issues:
+  cd mobile
+  .\diagnose-build.ps1
+
+See FINAL_SOLUTION.md for complete guide
+
+========================================

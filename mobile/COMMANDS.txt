@@ -1,0 +1,28 @@
+========================================
+QUICK COMMAND REFERENCE
+========================================
+
+POWERSHELL (use .\ prefix):
+  cd mobile
+  .\build-android.ps1
+  .\check-setup.ps1
+  .\setup-android-env.ps1
+
+COMMAND PROMPT / BATCH (no prefix):
+  cd mobile
+  build-android.bat
+
+EAS BUILD (Easiest - No SDK needed):
+  npm install -g eas-cli
+  eas login
+  eas build:configure
+  eas build --profile development --platform android
+
+START DEV SERVER:
+  cd mobile
+  npm start
+
+========================================
+IMPORTANT: In PowerShell, use .\ prefix!
+See HOW_TO_RUN_SCRIPTS.md for details.
+========================================

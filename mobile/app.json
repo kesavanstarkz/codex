@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "curex",
+    "slug": "curex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#2196F3"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.curex.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "CureX needs access to your camera for video consultations with doctors",
+        "NSMicrophoneUsageDescription": "CureX needs access to your microphone for video consultations with doctors"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2196F3"
+      },
+      "package": "com.curex.app",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-location",
+      "expo-notifications"
+    ]
+  }
+}
